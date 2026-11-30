@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Mint-Y-Dark-Catppuccin-Frappe-Rosewater
+Comment=Mint-Y layout with Catppuccin Frappe Rosewater colors
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Mint-Y-Dark-Catppuccin-Frappe-Rosewater
+MetacityTheme=Mint-Y
+IconTheme=Mint-Y-Blue
+CursorTheme=Bibata-Modern-Classic
+ButtonLayout=:minimize,maximize,close

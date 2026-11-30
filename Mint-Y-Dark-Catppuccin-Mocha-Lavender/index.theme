@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Mint-Y-Dark-Catppuccin-Mocha-Lavender
+Comment=Mint-Y layout with Catppuccin Mocha Lavender colors
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Mint-Y-Dark-Catppuccin-Mocha-Lavender
+MetacityTheme=Mint-Y
+IconTheme=Mint-Y-Blue
+CursorTheme=Bibata-Modern-Classic
+ButtonLayout=:minimize,maximize,close

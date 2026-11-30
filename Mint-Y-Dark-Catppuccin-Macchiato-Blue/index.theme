@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Mint-Y-Dark-Catppuccin-Macchiato-Blue
+Comment=Mint-Y layout with Catppuccin Macchiato Blue colors
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Mint-Y-Dark-Catppuccin-Macchiato-Blue
+MetacityTheme=Mint-Y
+IconTheme=Mint-Y-Blue
+CursorTheme=Bibata-Modern-Classic
+ButtonLayout=:minimize,maximize,close

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Mint-Y-Catppuccin-Latte-Green
+Comment=Mint-Y layout with Catppuccin Latte Green colors
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Mint-Y-Catppuccin-Latte-Green
+MetacityTheme=Mint-Y
+IconTheme=Mint-Y-Blue
+CursorTheme=Bibata-Modern-Classic
+ButtonLayout=:minimize,maximize,close
